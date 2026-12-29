@@ -1,0 +1,32 @@
+{
+  "sha256": "7da8018c981c0afffa70926a4a669114ba7dea1018eaa0e9befd59e38bf003f2",
+  "faces": [
+    {
+      "face": "F",
+      "paste_objects": 1417,
+      "classification": {
+        "pad": 1417
+      },
+      "separate_by_ref": {},
+      "fitted_exposed_SMD_without_paste": [],
+      "lowest_aperture_ratio_100um": 0.6604,
+      "min_overlap_pct": 99.771
+    },
+    {
+      "face": "B",
+      "paste_objects": 971,
+      "classification": {
+        "separate_aperture": 8,
+        "pad": 963
+      },
+      "separate_by_ref": {
+        "MP2": 4,
+        "MP1": 4
+      },
+      "fitted_exposed_SMD_without_paste": [],
+      "lowest_aperture_ratio_100um": 0.6604,
+      "min_overlap_pct": 99.86
+    }
+  ],
+  "model": "positive Gerber aperture vs exposed copper, geometric foil area ratio only"
+}

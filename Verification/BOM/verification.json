@@ -1,0 +1,24 @@
+{
+  "C": {
+    "sha256": "e242ad10a80ac2aa4e09a647c724c661801b1654379ee5a2a2c4efd1688b7988",
+    "symbols": 566,
+    "footprints": 566,
+    "in_placement": 528,
+    "dnp": 30,
+    "copper_ties": 8
+  },
+  "B": {
+    "sha256": "7da8018c981c0afffa70926a4a669114ba7dea1018eaa0e9befd59e38bf003f2",
+    "symbols": 763,
+    "footprints": 763,
+    "in_placement": 732,
+    "dnp": 31,
+    "copper_ties": 0
+  },
+  "fitted_codes": 173,
+  "mpn_reviewed_recently": 14,
+  "sites_recently_reviewed": 25,
+  "dated_cost_count": 159,
+  "dated_cost_cny": 1219.09,
+  "footprint_and_silicon_qualification": false
+}

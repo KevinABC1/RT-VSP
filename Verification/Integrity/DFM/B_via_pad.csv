@@ -1,0 +1,11 @@
+﻿face,net,ref,pin,via,type,xy,land_dia,drill,same_net,under_pad,bore_hits_pad,distance_mm,filled,capped
+F,GND,J204,28,V153,laser,"27.08000,44.25000",0.25,0.1,True,True,True,-0.05,True,True
+F,TYPEC0_SSTX2P,J204,30,V1670,laser,"27.08000,44.75000",0.25,0.1,True,True,True,-0.05,True,True
+F,TYPEC0_SSTX2N,J204,32,V1673,laser,"27.08000,45.25000",0.25,0.1,True,True,True,-0.05,True,True
+F,TYPEC0_SSRX2N,J204,34,V1677,laser,"25.96000,45.75000",0.25,0.1,True,True,True,-0.05,True,True
+F,TYPEC0_SSRX2P,J204,36,V1680,laser,"25.96000,46.25000",0.25,0.1,True,True,True,-0.05,True,True
+F,GND,J204,38,V173,laser,"25.96000,46.75000",0.25,0.1,True,True,True,-0.05,True,True
+B,TYPEC0_SSTX2N,C83,2,V1674,PTH,"63.20000,1.05846",0.46,0.3,True,True,True,-0.15,True,True
+B,TYPEC0_SSTX2P,C82,2,V1671,PTH,"61.92000,0.98178",0.46,0.3,True,True,True,-0.15,True,True
+B,TYPEC0_SSRX2P,R89,2,V1679,PTH,"60.64000,1.05847",0.46,0.3,True,True,True,-0.15,True,True
+B,TYPEC0_SSRX2N,R91,2,V1676,PTH,"59.36000,0.98179",0.46,0.3,True,True,True,-0.15,True,True

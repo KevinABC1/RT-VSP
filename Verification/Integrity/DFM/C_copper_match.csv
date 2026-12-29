@@ -1,0 +1,9 @@
+﻿layer,tracks,missing_segments,surplus_segments,flash_count,missing_pad_via_flashes,extra_flashes,regions,max_flash_bound_error_um,bounds_gt_1p5um
+8,5067,0,0,3539,0,0,58,0.001,0
+1,6731,0,0,4323,0,0,60,1.198,0
+2,259,0,0,1501,0,0,4,0.0,0
+3,2531,0,0,1082,0,0,31,0.0,0
+4,1011,0,0,1167,0,0,210,0.0,0
+5,3456,0,0,1093,0,0,118,0.0,0
+6,2719,0,0,1380,0,0,30,0.0,0
+7,382,0,0,1877,0,0,4,0.0,0

@@ -1,0 +1,12 @@
+{
+  "label": "E8CK",
+  "base": "E8CJ",
+  "source_sha": "3cb2d3e36e221b8f2d1007a8a5a1b5eefa6a122961fafac6011130e967917a13",
+  "source_carrier_sha": "6391f77be6b48ec68fc8dde0c579e94548d46ddd48016d117d6235f48e368adb",
+  "pcb": "e242ad10a80ac2aa4e09a647c724c661801b1654379ee5a2a2c4efd1688b7988",
+  "carrier_sha": "7da8018c981c0afffa70926a4a669114ba7dea1018eaa0e9befd59e38bf003f2",
+  "carrier": "E8CK",
+  "process": "HDI review candidate. 2+4+2 core, 2+2+2 carrier. Not released for fabrication.",
+  "coupon_target": false,
+  "release": false
+}

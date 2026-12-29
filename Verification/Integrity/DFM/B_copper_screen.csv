@@ -1,0 +1,3 @@
+﻿layer,kind,obj1,obj2,n1,n2,x,y,gap_mm,HDI_screen,client_first_mm,below_HDI_screen,below_first
+1,pad_via,V1170,U3.41,1V05_AVDD_PHY1,GND,23.399,30.3,0.101005,0.0762,0.1016,False,True
+1,pad_via,R240.2,V1031,GND,VCC4V0_SYS,39.750305,51.6,0.100305,0.0762,0.1016,False,True

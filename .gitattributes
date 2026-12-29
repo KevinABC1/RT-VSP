@@ -1,0 +1,10 @@
+# Preserve byte-exact checksums on all platforms.
+* -text
+*.mp4 binary
+*.jpg binary
+*.zip binary
+*.pdf binary
+*.step -diff
+*.kicad_pcb -diff
+*.gbr -diff
+*.drl -diff

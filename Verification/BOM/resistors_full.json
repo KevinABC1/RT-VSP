@@ -1,0 +1,18 @@
+{
+ "source": "KiCad netlist -> project variant -> PCB pad membership -> independent catalog R value and case, all R designators.",
+ "C": {
+  "pcb": "e242ad10a80ac2aa4e09a647c724c661801b1654379ee5a2a2c4efd1688b7988",
+  "xml": "7bc4bf700018424722cc066ec28b8e3f50e7888c53cb155cd32c3e3235fd50d5"
+ },
+ "B": {
+  "pcb": "7da8018c981c0afffa70926a4a669114ba7dea1018eaa0e9befd59e38bf003f2",
+  "xml": "5ec74731e5d048911ff350b6509e9bbb5860c31fd8cf35bce37dee1755091ceb"
+ },
+ "states": {
+  "fitted_value_package_match": 402,
+  "dnp_documented_value_match": 15,
+  "dnp_no_target_value": 33
+ },
+ "sites": 450,
+ "unique_codes": 53
+}

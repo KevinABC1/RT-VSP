@@ -1,0 +1,54 @@
+{
+  "sha": "7da8018c981c0afffa70926a4a669114ba7dea1018eaa0e9befd59e38bf003f2",
+  "cam_files": 17,
+  "warnings": {
+    "G90 after header (absolute)": 4
+  },
+  "drill_holes_including_slots": 2090,
+  "max_drill_rounding_um": 0.5,
+  "physical_segments": 12219,
+  "centroid_or_segment_delta": 0,
+  "faces": [
+    {
+      "face": "F",
+      "mask_count": 1685,
+      "stencil_count": 1417,
+      "mask_missing": 0,
+      "mask_unmapped": 0,
+      "mask_center_max_delta": 1e-06,
+      "paste_holes_without_expected_pad": 0,
+      "sites_without_paste": 0,
+      "paste_apertures_dnp": 0,
+      "pad_gap_lt100um": 0,
+      "opening_web_lt100um": 0,
+      "opening_web_lt4mil": 0,
+      "min_web_mm": 0.11998,
+      "openings_lt_066_at_100um": 0,
+      "openings_lt_066_at_80um": 0,
+      "ink_items": 491,
+      "silk_min_width": 0.147,
+      "ink_positive_within_150um_pairs": 0
+    },
+    {
+      "face": "B",
+      "mask_count": 1229,
+      "stencil_count": 971,
+      "mask_missing": 0,
+      "mask_unmapped": 0,
+      "mask_center_max_delta": 1e-06,
+      "paste_holes_without_expected_pad": 8,
+      "sites_without_paste": 0,
+      "paste_apertures_dnp": 0,
+      "pad_gap_lt100um": 0,
+      "opening_web_lt100um": 0,
+      "opening_web_lt4mil": 0,
+      "min_web_mm": 0.11839,
+      "openings_lt_066_at_100um": 0,
+      "openings_lt_066_at_80um": 0,
+      "ink_items": 127,
+      "silk_min_width": 0.14,
+      "ink_positive_within_150um_pairs": 0
+    }
+  ],
+  "limitations": "Silk gaps based on positive ink before mask subtraction. Paste area/perimeter ratios are geometric estimates, not stencil approval."
+}

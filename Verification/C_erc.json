@@ -1,0 +1,157 @@
+{
+  "$schema": "https://schemas.kicad.org/erc.v1.json",
+  "coordinate_units": "mm",
+  "date": "2026-12-29T21:10:36",
+  "ignored_checks": [
+    {
+      "description": "Global label only appears once in the schematic",
+      "key": "single_global_label"
+    },
+    {
+      "description": "Four connection points are joined together",
+      "key": "four_way_junction"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "included_severities": [
+    "error",
+    "warning",
+    "exclusion"
+  ],
+  "kicad_version": "10.0.8",
+  "sheets": [
+    {
+      "path": "/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5",
+      "violations": []
+    },
+    {
+      "path": "/C00/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/f527b0c3-45a2-50ce-a085-a13f81c224cf",
+      "violations": []
+    },
+    {
+      "path": "/CP1/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/0ab1d190-a5ea-513c-a1ae-1ce2aed3c8ca",
+      "violations": []
+    },
+    {
+      "path": "/CP2/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/e25a4368-4448-53b0-b944-38a51d36b0e8",
+      "violations": []
+    },
+    {
+      "path": "/BTB/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/a7cc18b1-f943-506f-950b-ded47f93aa36",
+      "violations": []
+    },
+    {
+      "path": "/C01/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/8bb91607-0409-5a29-960d-d225ee785bdd",
+      "violations": []
+    },
+    {
+      "path": "/C02/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/983d7630-9c55-53c0-a848-103640127620",
+      "violations": []
+    },
+    {
+      "path": "/C03/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/b9c48b81-dd0f-55be-a368-e92c7c797520",
+      "violations": []
+    },
+    {
+      "path": "/C04/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/b094c9ad-2938-59a9-80b4-6e7218bbe275",
+      "violations": []
+    },
+    {
+      "path": "/C05/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/a2b55e00-7540-532c-85eb-a8845263eb7e",
+      "violations": []
+    },
+    {
+      "path": "/C06/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/6be03940-f46e-5ebb-929e-3426037c43be",
+      "violations": []
+    },
+    {
+      "path": "/C07/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/2466b5bf-23a5-5136-86e2-20f1fe4e0239",
+      "violations": []
+    },
+    {
+      "path": "/C08/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/70e98a29-167b-5aa7-a395-2845dfa0a969",
+      "violations": []
+    },
+    {
+      "path": "/C09/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/cd2abf54-775d-5570-9cd0-2c7fd73fdedc",
+      "violations": []
+    },
+    {
+      "path": "/C10/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/c7c461ce-5abd-503f-a36c-62ad3a0fec0f",
+      "violations": []
+    },
+    {
+      "path": "/C11/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/b85a5257-5238-5cd1-a234-c17021d29456",
+      "violations": []
+    },
+    {
+      "path": "/C12/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/2dddaa72-8ee7-5689-82a5-86949f29753d",
+      "violations": []
+    },
+    {
+      "path": "/C13/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/0c138b68-3f8d-5b18-8c5b-695b1ad717b0",
+      "violations": []
+    },
+    {
+      "path": "/C14/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/f0a852fb-78d9-5976-ada9-914f91947c6b",
+      "violations": []
+    },
+    {
+      "path": "/C15/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/3c2f6546-bdb2-5f28-8c1a-3a7ed1008045",
+      "violations": []
+    },
+    {
+      "path": "/C16/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/0e705106-63c4-5dfb-a4eb-50db1818450d",
+      "violations": []
+    },
+    {
+      "path": "/C17/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/a079caf0-d5f5-5f9b-9d3e-f8df6a4d85f1",
+      "violations": []
+    },
+    {
+      "path": "/C18/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/c0b07185-1090-522d-b569-aaf5cbf51555",
+      "violations": []
+    },
+    {
+      "path": "/C19/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/181b6a37-52f6-5d2e-ae78-a8992125470b",
+      "violations": []
+    },
+    {
+      "path": "/C21/",
+      "uuid_path": "/7fb64910-1fbf-5ab8-b372-bd6389e8dbe5/c8a33468-c7a3-5afa-a2b7-c525bac0699e",
+      "violations": []
+    }
+  ],
+  "source": "RTVSP_CoreBoard.kicad_sch"
+}

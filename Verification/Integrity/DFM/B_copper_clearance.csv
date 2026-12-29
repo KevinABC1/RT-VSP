@@ -1,0 +1,7 @@
+﻿layer,copper,thickness,trace_min_mm,gap_min_mm,edge_min_mm,edge_net,edge_obj,outside,close_pairs,under_3mil,pad_trace_low,ties,minimum_by_type
+1,F.Cu,0.035,0.101,0.100305,0.519,TYPEC0_SBU2,V1489,0,3521,0,0,0,"{'pad_track': 0.10101, 'pad_via': 0.100305, 'track_via': 0.101, 'track_track': 0.10046, 'via_via': 0.101847, 'via_zone': 0.1395, 'track_zone': 0.139499}"
+2,In1.Cu,0.035,,0.101847,0.519,TYPEC0_SBU2,V1489,0,1474,0,0,0,"{'via_via': 0.101847, 'pad_via': 0.104945, 'via_zone': 0.126499, 'pad_zone': 0.126499}"
+3,In2.Cu,0.018,0.108,0.101847,0.519,TYPEC0_SBU2,V1489,0,310,0,0,0,"{'via_via': 0.101847, 'pad_via': 0.104945, 'track_via': 0.141, 'track_track': 0.15}"
+4,In3.Cu,0.018,0.1,0.101847,0.519,TYPEC0_SBU2,V1489,0,3445,0,0,0,"{'track_via': 0.10237, 'via_via': 0.101847, 'track_track': 0.102475, 'pad_track': 0.10314, 'pad_via': 0.104945, 'track_zone': 0.126497, 'via_zone': 0.126499, 'pad_zone': 0.126498, 'zone_zone': 0.144405}"
+5,In4.Cu,0.035,,0.101847,0.519,TYPEC0_SBU2,V1489,0,1466,0,0,0,"{'via_via': 0.101847, 'pad_via': 0.104945, 'via_zone': 0.126499, 'pad_zone': 0.126499}"
+6,B.Cu,0.035,0.1,0.100558,0.519,TYPEC0_SBU2,V1489,0,3123,0,0,0,"{'pad_track': 0.101782, 'track_track': 0.100703, 'track_via': 0.100558, 'via_via': 0.101847, 'pad_via': 0.102305, 'pad_pad': 0.120435, 'via_zone': 0.1455, 'track_zone': 0.1455, 'pad_zone': 0.146499}"

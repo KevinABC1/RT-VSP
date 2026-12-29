@@ -1,0 +1,6188 @@
+{
+  "Libraries/RTVSP_Assembly.pretty/DPY_2_1x0.6_P0.65.kicad_mod": {
+    "name": "DPY_2_1x0.6_P0.65",
+    "pads": [
+      {
+        "pin": "2",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.324993,
+          0.0,
+          0.0
+        ],
+        "wh": [
+          0.399999,
+          0.599999
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "1",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.324993,
+          0.0,
+          0.0
+        ],
+        "wh": [
+          0.399999,
+          0.599999
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      }
+    ],
+    "body": [
+      -0.5,
+      -0.3,
+      0.5,
+      0.3
+    ],
+    "marker": "left",
+    "court": [
+      -1.05,
+      -0.675,
+      1.05,
+      0.675,
+      0.05
+    ],
+    "model": "Proxy/DPY2.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Libraries/RTVSP_Assembly.pretty/FBGA153_KLMBG2JETD_P0.50.kicad_mod": {
+    "name": "FBGA153_KLMBG2JETD_P0.50",
+    "pads": [
+      {
+        "pin": "A1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "D1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          -1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "L1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P1",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -3.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "C2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "D2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          -1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "L2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "P2",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.75,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "C3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "D3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          -1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "L3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P3",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -2.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A4",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.75,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B4",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.75,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "C4",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.75,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "D4",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.75,
+          -1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M4",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.75,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N4",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.75,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P4",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.75,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "C5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "M5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "P5",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -1.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "C6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0
+      },
+      {
+        "pin": "E6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P6",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.75,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P7",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          -0.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P8",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P9",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          0.75,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P10",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A11",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.75,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B11",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.75,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C11",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.75,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M11",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.75,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N11",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.75,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P11",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          1.75,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "D12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          -1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "L12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P12",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "D13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          -1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "L13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P13",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          2.75,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "A14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          -3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "B14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          -2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "C14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          -2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "D14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          -1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "E14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          -1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "F14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          -0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "G14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          -0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "H14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          0.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "J14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          0.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "K14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          1.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "L14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          1.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "M14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          2.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "N14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          2.75,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      },
+      {
+        "pin": "P14",
+        "type": "smd",
+        "shape": "circle",
+        "pos": [
+          3.25,
+          3.25,
+          0.0
+        ],
+        "wh": [
+          0.24,
+          0.24
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask"
+        ],
+        "expansion": 0.0508
+      }
+    ],
+    "body": [
+      -5.75,
+      -6.5,
+      5.75,
+      6.5
+    ],
+    "marker": "left",
+    "court": [
+      -6.5,
+      -7.25,
+      6.5,
+      7.25,
+      0.05
+    ],
+    "model": "Proxy/KLMBG2JETD_B041_FBGA153.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stencil": [
+      [
+        -3.369993,
+        -3.369993,
+        -3.129994,
+        -3.129994,
+        0.024
+      ],
+      [
+        -3.369993,
+        -2.869994,
+        -3.129994,
+        -2.629995,
+        0.024
+      ],
+      [
+        -3.369993,
+        -2.369995,
+        -3.129994,
+        -2.129996,
+        0.024
+      ],
+      [
+        -3.369993,
+        -1.869996,
+        -3.129994,
+        -1.629997,
+        0.024
+      ],
+      [
+        -3.369993,
+        -1.369997,
+        -3.129994,
+        -1.129998,
+        0.024
+      ],
+      [
+        -3.369993,
+        -0.869998,
+        -3.129994,
+        -0.629999,
+        0.024
+      ],
+      [
+        -3.369993,
+        -0.369999,
+        -3.129994,
+        -0.13,
+        0.024
+      ],
+      [
+        -3.369993,
+        0.13,
+        -3.129994,
+        0.369999,
+        0.024
+      ],
+      [
+        -3.369993,
+        0.629999,
+        -3.129994,
+        0.869998,
+        0.024
+      ],
+      [
+        -3.369993,
+        1.129998,
+        -3.129994,
+        1.369997,
+        0.024
+      ],
+      [
+        -3.369993,
+        1.629997,
+        -3.129994,
+        1.869996,
+        0.024
+      ],
+      [
+        -3.369993,
+        2.129996,
+        -3.129994,
+        2.369995,
+        0.024
+      ],
+      [
+        -3.369993,
+        2.629995,
+        -3.129994,
+        2.869994,
+        0.024
+      ],
+      [
+        -3.369993,
+        3.129994,
+        -3.129994,
+        3.369993,
+        0.024
+      ],
+      [
+        -2.869994,
+        -3.369993,
+        -2.629995,
+        -3.129994,
+        0.024
+      ],
+      [
+        -2.869994,
+        -2.869994,
+        -2.629995,
+        -2.629995,
+        0.024
+      ],
+      [
+        -2.869994,
+        -2.369995,
+        -2.629995,
+        -2.129996,
+        0.024
+      ],
+      [
+        -2.869994,
+        -1.869996,
+        -2.629995,
+        -1.629997,
+        0.024
+      ],
+      [
+        -2.869994,
+        -1.369997,
+        -2.629995,
+        -1.129998,
+        0.024
+      ],
+      [
+        -2.869994,
+        -0.869998,
+        -2.629995,
+        -0.629999,
+        0.024
+      ],
+      [
+        -2.869994,
+        -0.369999,
+        -2.629995,
+        -0.13,
+        0.024
+      ],
+      [
+        -2.869994,
+        0.13,
+        -2.629995,
+        0.369999,
+        0.024
+      ],
+      [
+        -2.869994,
+        0.629999,
+        -2.629995,
+        0.869998,
+        0.024
+      ],
+      [
+        -2.869994,
+        1.129998,
+        -2.629995,
+        1.369997,
+        0.024
+      ],
+      [
+        -2.869994,
+        1.629997,
+        -2.629995,
+        1.869996,
+        0.024
+      ],
+      [
+        -2.869994,
+        2.129996,
+        -2.629995,
+        2.369995,
+        0.024
+      ],
+      [
+        -2.869994,
+        2.629995,
+        -2.629995,
+        2.869994,
+        0.024
+      ],
+      [
+        -2.869994,
+        3.129994,
+        -2.629995,
+        3.369993,
+        0.024
+      ],
+      [
+        -2.369995,
+        -3.369993,
+        -2.129996,
+        -3.129994,
+        0.024
+      ],
+      [
+        -2.369995,
+        -2.869994,
+        -2.129996,
+        -2.629995,
+        0.024
+      ],
+      [
+        -2.369995,
+        -2.369995,
+        -2.129996,
+        -2.129996,
+        0.024
+      ],
+      [
+        -2.369995,
+        -1.869996,
+        -2.129996,
+        -1.629997,
+        0.024
+      ],
+      [
+        -2.369995,
+        -1.369997,
+        -2.129996,
+        -1.129998,
+        0.024
+      ],
+      [
+        -2.369995,
+        -0.869998,
+        -2.129996,
+        -0.629999,
+        0.024
+      ],
+      [
+        -2.369995,
+        -0.369999,
+        -2.129996,
+        -0.13,
+        0.024
+      ],
+      [
+        -2.369995,
+        0.13,
+        -2.129996,
+        0.369999,
+        0.024
+      ],
+      [
+        -2.369995,
+        0.629999,
+        -2.129996,
+        0.869998,
+        0.024
+      ],
+      [
+        -2.369995,
+        1.129998,
+        -2.129996,
+        1.369997,
+        0.024
+      ],
+      [
+        -2.369995,
+        1.629997,
+        -2.129996,
+        1.869996,
+        0.024
+      ],
+      [
+        -2.369995,
+        2.129996,
+        -2.129996,
+        2.369995,
+        0.024
+      ],
+      [
+        -2.369995,
+        2.629995,
+        -2.129996,
+        2.869994,
+        0.024
+      ],
+      [
+        -2.369995,
+        3.129994,
+        -2.129996,
+        3.369993,
+        0.024
+      ],
+      [
+        -1.869996,
+        -3.369993,
+        -1.629997,
+        -3.129994,
+        0.024
+      ],
+      [
+        -1.869996,
+        -2.869994,
+        -1.629997,
+        -2.629995,
+        0.024
+      ],
+      [
+        -1.869996,
+        -2.369995,
+        -1.629997,
+        -2.129996,
+        0.024
+      ],
+      [
+        -1.869996,
+        -1.869996,
+        -1.629997,
+        -1.629997,
+        0.024
+      ],
+      [
+        -1.869996,
+        2.129996,
+        -1.629997,
+        2.369995,
+        0.024
+      ],
+      [
+        -1.869996,
+        2.629995,
+        -1.629997,
+        2.869994,
+        0.024
+      ],
+      [
+        -1.869996,
+        3.129994,
+        -1.629997,
+        3.369993,
+        0.024
+      ],
+      [
+        -1.369997,
+        -3.369993,
+        -1.129998,
+        -3.129994,
+        0.024
+      ],
+      [
+        -1.369997,
+        -2.869994,
+        -1.129998,
+        -2.629995,
+        0.024
+      ],
+      [
+        -1.369997,
+        -2.369995,
+        -1.129998,
+        -2.129996,
+        0.024
+      ],
+      [
+        -1.369997,
+        -1.369997,
+        -1.129998,
+        -1.129998,
+        0.024
+      ],
+      [
+        -1.369997,
+        -0.869998,
+        -1.129998,
+        -0.629999,
+        0.024
+      ],
+      [
+        -1.369997,
+        -0.369999,
+        -1.129998,
+        -0.13,
+        0.024
+      ],
+      [
+        -1.369997,
+        0.13,
+        -1.129998,
+        0.369999,
+        0.024
+      ],
+      [
+        -1.369997,
+        0.629999,
+        -1.129998,
+        0.869998,
+        0.024
+      ],
+      [
+        -1.369997,
+        1.129998,
+        -1.129998,
+        1.369997,
+        0.024
+      ],
+      [
+        -1.369997,
+        2.129996,
+        -1.129998,
+        2.369995,
+        0.024
+      ],
+      [
+        -1.369997,
+        2.629995,
+        -1.129998,
+        2.869994,
+        0.024
+      ],
+      [
+        -1.369997,
+        3.129994,
+        -1.129998,
+        3.369993,
+        0.024
+      ],
+      [
+        -0.869998,
+        -3.369993,
+        -0.629999,
+        -3.129994,
+        0.024
+      ],
+      [
+        -0.869998,
+        -2.869994,
+        -0.629999,
+        -2.629995,
+        0.024
+      ],
+      [
+        -0.869998,
+        -2.369995,
+        -0.629999,
+        -2.129996,
+        0.024
+      ],
+      [
+        -0.869998,
+        -1.369997,
+        -0.629999,
+        -1.129998,
+        0.024
+      ],
+      [
+        -0.869998,
+        1.129998,
+        -0.629999,
+        1.369997,
+        0.024
+      ],
+      [
+        -0.869998,
+        2.129996,
+        -0.629999,
+        2.369995,
+        0.024
+      ],
+      [
+        -0.869998,
+        2.629995,
+        -0.629999,
+        2.869994,
+        0.024
+      ],
+      [
+        -0.869998,
+        3.129994,
+        -0.629999,
+        3.369993,
+        0.024
+      ],
+      [
+        -0.369999,
+        -3.369993,
+        -0.13,
+        -3.129994,
+        0.024
+      ],
+      [
+        -0.369999,
+        -2.869994,
+        -0.13,
+        -2.629995,
+        0.024
+      ],
+      [
+        -0.369999,
+        -2.369995,
+        -0.13,
+        -2.129996,
+        0.024
+      ],
+      [
+        -0.369999,
+        -1.369997,
+        -0.13,
+        -1.129998,
+        0.024
+      ],
+      [
+        -0.369999,
+        1.129998,
+        -0.13,
+        1.369997,
+        0.024
+      ],
+      [
+        -0.369999,
+        2.129996,
+        -0.13,
+        2.369995,
+        0.024
+      ],
+      [
+        -0.369999,
+        2.629995,
+        -0.13,
+        2.869994,
+        0.024
+      ],
+      [
+        -0.369999,
+        3.129994,
+        -0.13,
+        3.369993,
+        0.024
+      ],
+      [
+        0.13,
+        -3.369993,
+        0.369999,
+        -3.129994,
+        0.024
+      ],
+      [
+        0.13,
+        -2.869994,
+        0.369999,
+        -2.629995,
+        0.024
+      ],
+      [
+        0.13,
+        -2.369995,
+        0.369999,
+        -2.129996,
+        0.024
+      ],
+      [
+        0.13,
+        -1.369997,
+        0.369999,
+        -1.129998,
+        0.024
+      ],
+      [
+        0.13,
+        1.129998,
+        0.369999,
+        1.369997,
+        0.024
+      ],
+      [
+        0.13,
+        2.129996,
+        0.369999,
+        2.369995,
+        0.024
+      ],
+      [
+        0.13,
+        2.629995,
+        0.369999,
+        2.869994,
+        0.024
+      ],
+      [
+        0.13,
+        3.129994,
+        0.369999,
+        3.369993,
+        0.024
+      ],
+      [
+        0.629999,
+        -3.369993,
+        0.869998,
+        -3.129994,
+        0.024
+      ],
+      [
+        0.629999,
+        -2.869994,
+        0.869998,
+        -2.629995,
+        0.024
+      ],
+      [
+        0.629999,
+        -2.369995,
+        0.869998,
+        -2.129996,
+        0.024
+      ],
+      [
+        0.629999,
+        -1.369997,
+        0.869998,
+        -1.129998,
+        0.024
+      ],
+      [
+        0.629999,
+        1.129998,
+        0.869998,
+        1.369997,
+        0.024
+      ],
+      [
+        0.629999,
+        2.129996,
+        0.869998,
+        2.369995,
+        0.024
+      ],
+      [
+        0.629999,
+        2.629995,
+        0.869998,
+        2.869994,
+        0.024
+      ],
+      [
+        0.629999,
+        3.129994,
+        0.869998,
+        3.369993,
+        0.024
+      ],
+      [
+        1.129998,
+        -3.369993,
+        1.369997,
+        -3.129994,
+        0.024
+      ],
+      [
+        1.129998,
+        -2.869994,
+        1.369997,
+        -2.629995,
+        0.024
+      ],
+      [
+        1.129998,
+        -2.369995,
+        1.369997,
+        -2.129996,
+        0.024
+      ],
+      [
+        1.129998,
+        -1.369997,
+        1.369997,
+        -1.129998,
+        0.024
+      ],
+      [
+        1.129998,
+        -0.869998,
+        1.369997,
+        -0.629999,
+        0.024
+      ],
+      [
+        1.129998,
+        -0.369999,
+        1.369997,
+        -0.13,
+        0.024
+      ],
+      [
+        1.129998,
+        0.13,
+        1.369997,
+        0.369999,
+        0.024
+      ],
+      [
+        1.129998,
+        0.629999,
+        1.369997,
+        0.869998,
+        0.024
+      ],
+      [
+        1.129998,
+        1.129998,
+        1.369997,
+        1.369997,
+        0.024
+      ],
+      [
+        1.129998,
+        2.129996,
+        1.369997,
+        2.369995,
+        0.024
+      ],
+      [
+        1.129998,
+        2.629995,
+        1.369997,
+        2.869994,
+        0.024
+      ],
+      [
+        1.129998,
+        3.129994,
+        1.369997,
+        3.369993,
+        0.024
+      ],
+      [
+        1.629997,
+        -3.369993,
+        1.869996,
+        -3.129994,
+        0.024
+      ],
+      [
+        1.629997,
+        -2.869994,
+        1.869996,
+        -2.629995,
+        0.024
+      ],
+      [
+        1.629997,
+        -2.369995,
+        1.869996,
+        -2.129996,
+        0.024
+      ],
+      [
+        1.629997,
+        2.129996,
+        1.869996,
+        2.369995,
+        0.024
+      ],
+      [
+        1.629997,
+        2.629995,
+        1.869996,
+        2.869994,
+        0.024
+      ],
+      [
+        1.629997,
+        3.129994,
+        1.869996,
+        3.369993,
+        0.024
+      ],
+      [
+        2.129996,
+        -3.369993,
+        2.369995,
+        -3.129994,
+        0.024
+      ],
+      [
+        2.129996,
+        -2.869994,
+        2.369995,
+        -2.629995,
+        0.024
+      ],
+      [
+        2.129996,
+        -2.369995,
+        2.369995,
+        -2.129996,
+        0.024
+      ],
+      [
+        2.129996,
+        -1.869996,
+        2.369995,
+        -1.629997,
+        0.024
+      ],
+      [
+        2.129996,
+        -1.369997,
+        2.369995,
+        -1.129998,
+        0.024
+      ],
+      [
+        2.129996,
+        -0.869998,
+        2.369995,
+        -0.629999,
+        0.024
+      ],
+      [
+        2.129996,
+        -0.369999,
+        2.369995,
+        -0.13,
+        0.024
+      ],
+      [
+        2.129996,
+        0.13,
+        2.369995,
+        0.369999,
+        0.024
+      ],
+      [
+        2.129996,
+        0.629999,
+        2.369995,
+        0.869998,
+        0.024
+      ],
+      [
+        2.129996,
+        1.129998,
+        2.369995,
+        1.369997,
+        0.024
+      ],
+      [
+        2.129996,
+        1.629997,
+        2.369995,
+        1.869996,
+        0.024
+      ],
+      [
+        2.129996,
+        2.129996,
+        2.369995,
+        2.369995,
+        0.024
+      ],
+      [
+        2.129996,
+        2.629995,
+        2.369995,
+        2.869994,
+        0.024
+      ],
+      [
+        2.129996,
+        3.129994,
+        2.369995,
+        3.369993,
+        0.024
+      ],
+      [
+        2.629995,
+        -3.369993,
+        2.869994,
+        -3.129994,
+        0.024
+      ],
+      [
+        2.629995,
+        -2.869994,
+        2.869994,
+        -2.629995,
+        0.024
+      ],
+      [
+        2.629995,
+        -2.369995,
+        2.869994,
+        -2.129996,
+        0.024
+      ],
+      [
+        2.629995,
+        -1.869996,
+        2.869994,
+        -1.629997,
+        0.024
+      ],
+      [
+        2.629995,
+        -1.369997,
+        2.869994,
+        -1.129998,
+        0.024
+      ],
+      [
+        2.629995,
+        -0.869998,
+        2.869994,
+        -0.629999,
+        0.024
+      ],
+      [
+        2.629995,
+        -0.369999,
+        2.869994,
+        -0.13,
+        0.024
+      ],
+      [
+        2.629995,
+        0.13,
+        2.869994,
+        0.369999,
+        0.024
+      ],
+      [
+        2.629995,
+        0.629999,
+        2.869994,
+        0.869998,
+        0.024
+      ],
+      [
+        2.629995,
+        1.129998,
+        2.869994,
+        1.369997,
+        0.024
+      ],
+      [
+        2.629995,
+        1.629997,
+        2.869994,
+        1.869996,
+        0.024
+      ],
+      [
+        2.629995,
+        2.129996,
+        2.869994,
+        2.369995,
+        0.024
+      ],
+      [
+        2.629995,
+        2.629995,
+        2.869994,
+        2.869994,
+        0.024
+      ],
+      [
+        2.629995,
+        3.129994,
+        2.869994,
+        3.369993,
+        0.024
+      ],
+      [
+        3.129994,
+        -3.369993,
+        3.369993,
+        -3.129994,
+        0.024
+      ],
+      [
+        3.129994,
+        -2.869994,
+        3.369993,
+        -2.629995,
+        0.024
+      ],
+      [
+        3.129994,
+        -2.369995,
+        3.369993,
+        -2.129996,
+        0.024
+      ],
+      [
+        3.129994,
+        -1.869996,
+        3.369993,
+        -1.629997,
+        0.024
+      ],
+      [
+        3.129994,
+        -1.369997,
+        3.369993,
+        -1.129998,
+        0.024
+      ],
+      [
+        3.129994,
+        -0.869998,
+        3.369993,
+        -0.629999,
+        0.024
+      ],
+      [
+        3.129994,
+        -0.369999,
+        3.369993,
+        -0.13,
+        0.024
+      ],
+      [
+        3.129994,
+        0.13,
+        3.369993,
+        0.369999,
+        0.024
+      ],
+      [
+        3.129994,
+        0.629999,
+        3.369993,
+        0.869998,
+        0.024
+      ],
+      [
+        3.129994,
+        1.129998,
+        3.369993,
+        1.369997,
+        0.024
+      ],
+      [
+        3.129994,
+        1.629997,
+        3.369993,
+        1.869996,
+        0.024
+      ],
+      [
+        3.129994,
+        2.129996,
+        3.369993,
+        2.369995,
+        0.024
+      ],
+      [
+        3.129994,
+        2.629995,
+        3.369993,
+        2.869994,
+        0.024
+      ],
+      [
+        3.129994,
+        3.129994,
+        3.369993,
+        3.369993,
+        0.024
+      ]
+    ]
+  },
+  "Libraries/RTVSP_R4.pretty/DPY_2_1x0.6_P0.65.kicad_mod": {
+    "name": "DPY_2_1x0.6_P0.65",
+    "pads": [
+      {
+        "pin": "2",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.324993,
+          0.0,
+          0.0
+        ],
+        "wh": [
+          0.399999,
+          0.599999
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "1",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.324993,
+          0.0,
+          0.0
+        ],
+        "wh": [
+          0.399999,
+          0.599999
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      }
+    ],
+    "body": [
+      -0.5,
+      -0.3,
+      0.5,
+      0.3
+    ],
+    "marker": "left",
+    "court": [
+      -0.674993,
+      -0.45,
+      0.674992,
+      0.45,
+      0.05
+    ],
+    "model": "Proxy/DPY2.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Libraries/RTVSP_R4.pretty/DQA10_TPD4E02B04.kicad_mod": {
+    "name": "DQA10_TPD4E02B04",
+    "pads": [
+      {
+        "pin": "6",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.999998,
+          -0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "7",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.500126,
+          -0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "8",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.0,
+          -0.399999,
+          0.0
+        ],
+        "wh": [
+          0.399999,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "9",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.499872,
+          -0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "10",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.999998,
+          -0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "5",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.999998,
+          0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "4",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.500126,
+          0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "3",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.0,
+          0.399999,
+          0.0
+        ],
+        "wh": [
+          0.399999,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "2",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.499872,
+          0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "1",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.999998,
+          0.399999,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.564998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      }
+    ],
+    "body": [
+      -1.25,
+      -0.5,
+      1.25,
+      0.5
+    ],
+    "marker": "left",
+    "court": [
+      -1.50001,
+      -0.9325,
+      1.50001,
+      0.9325,
+      0.05
+    ],
+    "model": "Proxy/TI_DQA10.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Libraries/RTVSP_R4.pretty/FH12_22S_0.5SH_55.kicad_mod": {
+    "name": "FH12_22S_0.5SH_55",
+    "pads": [
+      {
+        "pin": "1",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -5.249926,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "2",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -4.750054,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "3",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -4.249928,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "4",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -3.750056,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "5",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -3.24993,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "6",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -2.750058,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "7",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -2.249932,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "8",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -1.75006,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "9",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -1.249934,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "10",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.750062,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "11",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -0.25019,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "12",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.249936,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "13",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          0.750062,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "14",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          1.249934,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "15",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          1.75006,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "16",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          2.249932,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "17",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          2.750058,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "18",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          3.24993,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "19",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          3.750056,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "20",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          4.249928,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "21",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          4.750054,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "22",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          5.249926,
+          -1.505052,
+          0.0
+        ],
+        "wh": [
+          0.2,
+          0.999998
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "23",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          7.29996,
+          1.505052,
+          0.0
+        ],
+        "wh": [
+          1.599997,
+          2.199996
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "24",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -7.29996,
+          1.505052,
+          0.0
+        ],
+        "wh": [
+          1.599997,
+          2.199996
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      }
+    ],
+    "body": [
+      -7.05,
+      -1.105,
+      7.05,
+      4.495
+    ],
+    "marker": "left",
+    "court": [
+      -8.49996,
+      -2.40505,
+      8.49996,
+      4.89499,
+      0.05
+    ],
+    "model": "A51/aa51_Hirose_FH12_22.step",
+    "transform": {
+      "offset": [
+        0.0,
+        -0.095,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Libraries/RTVSP_R4.pretty/HDMI_001C_THT_G1_G4_Ring205_P180.kicad_mod": {
+    "name": "HDMI_001C_THT_G1_G4_Ring205_P180",
+    "pads": [
+      {
+        "pin": "1",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          5.300091,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "2",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          4.731131,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "3",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          4.145153,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "4",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          3.575177,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "5",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          2.990215,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "6",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          2.419223,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "7",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          1.835023,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "8",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          1.263269,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "9",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          0.680085,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "10",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          0.107315,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "11",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -0.474853,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "12",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -1.048893,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "13",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -1.629791,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "14",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -2.204847,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "15",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -2.784983,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "16",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -3.360801,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "17",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -3.939921,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "18",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -4.516755,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "19",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -5.094859,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "G1",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          -6.049899,
+          -3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "G2",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          3.449955,
+          -3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "G3",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          -2.950083,
+          3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "G4",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          6.049899,
+          3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "",
+        "type": "np_thru_hole",
+        "shape": "circle",
+        "pos": [
+          7.200011,
+          -1.499997
+        ],
+        "wh": [
+          1.8,
+          1.8
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          1.8
+        ]
+      },
+      {
+        "pin": "",
+        "type": "np_thru_hole",
+        "shape": "circle",
+        "pos": [
+          -6.049899,
+          2.000123
+        ],
+        "wh": [
+          1.8,
+          1.8
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          1.8
+        ]
+      }
+    ],
+    "body": [
+      -7.4,
+      -3.85,
+      15.7,
+      3.85
+    ],
+    "marker": "right",
+    "court": [
+      -8.0499,
+      -4.35006,
+      16.09997,
+      4.35006,
+      0.05
+    ],
+    "model": "A51/aa51_HDMI_001C.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Libraries/RTVSP_R4.pretty/HDMI_001C_THT_Ring205_P180.kicad_mod": {
+    "name": "HDMI_001C_THT_Ring205_P180",
+    "pads": [
+      {
+        "pin": "1",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          5.300091,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "2",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          4.731131,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "3",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          4.145153,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "4",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          3.575177,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "5",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          2.990215,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "6",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          2.419223,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "7",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          1.835023,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "8",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          1.263269,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "9",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          0.680085,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "10",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          0.107315,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "11",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -0.474853,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "12",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -1.048893,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "13",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -1.629791,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "14",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -2.204847,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "15",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -2.784983,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "16",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -3.360801,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "17",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -3.939921,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "18",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -4.516755,
+          0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "19",
+        "type": "thru_hole",
+        "shape": "circle",
+        "pos": [
+          -5.094859,
+          -0.499999,
+          0.0
+        ],
+        "wh": [
+          0.96,
+          0.96
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          0.550012
+        ]
+      },
+      {
+        "pin": "20",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          -6.049899,
+          -3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "20",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          3.449955,
+          -3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "20",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          -2.950083,
+          3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "20",
+        "type": "thru_hole",
+        "shape": "oval",
+        "pos": [
+          6.049899,
+          3.250057,
+          0.0
+        ],
+        "wh": [
+          3.199994,
+          1.399997
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          2.699995,
+          0.900024
+        ]
+      },
+      {
+        "pin": "",
+        "type": "np_thru_hole",
+        "shape": "circle",
+        "pos": [
+          7.200011,
+          -1.499997
+        ],
+        "wh": [
+          1.8,
+          1.8
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          1.8
+        ]
+      },
+      {
+        "pin": "",
+        "type": "np_thru_hole",
+        "shape": "circle",
+        "pos": [
+          -6.049899,
+          2.000123
+        ],
+        "wh": [
+          1.8,
+          1.8
+        ],
+        "layers": [
+          "*.Cu",
+          "*.Mask"
+        ],
+        "hole": [
+          1.8
+        ]
+      }
+    ],
+    "body": [
+      -7.4,
+      -3.85,
+      15.7,
+      3.85
+    ],
+    "marker": "right",
+    "court": [
+      -8.0499,
+      -4.35006,
+      16.09997,
+      4.35006,
+      0.05
+    ],
+    "model": "A51/aa51_HDMI_001C.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Libraries/RTVSP_R4.pretty/SOD323_B5819WS.kicad_mod": {
+    "name": "SOD323_B5819WS",
+    "pads": [
+      {
+        "pin": "2",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          1.139927,
+          5.1e-05,
+          90.0
+        ],
+        "wh": [
+          0.629996,
+          0.829996
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "expansion": 0.050013
+      },
+      {
+        "pin": "1",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -1.139977,
+          5.1e-05,
+          90.0
+        ],
+        "wh": [
+          0.629996,
+          0.829996
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ],
+        "expansion": 0.050013
+      }
+    ],
+    "body": [
+      -0.85,
+      -0.65,
+      0.85,
+      0.65
+    ],
+    "marker": "left",
+    "court": [
+      -1.74497,
+      -0.84001,
+      1.74492,
+      0.83999,
+      0.05
+    ],
+    "model": "Proxy/SOD323_B5819WS.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Libraries/RTVSP_R4.pretty/SOT323_2SK3018_C194460_2p20.kicad_mod": {
+    "name": "SOT323_2SK3018_C194460_2p20",
+    "pads": [
+      {
+        "pin": "1",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          1.1,
+          0.65,
+          0.0
+        ],
+        "wh": [
+          0.8,
+          0.5
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "2",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          1.1,
+          -0.65,
+          0.0
+        ],
+        "wh": [
+          0.8,
+          0.5
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      },
+      {
+        "pin": "3",
+        "type": "smd",
+        "shape": "rect",
+        "pos": [
+          -1.1,
+          0.0,
+          0.0
+        ],
+        "wh": [
+          0.8,
+          0.5
+        ],
+        "layers": [
+          "F.Cu",
+          "F.Mask",
+          "F.Paste"
+        ]
+      }
+    ],
+    "body": [
+      -0.65,
+      -1,
+      0.65,
+      1
+    ],
+    "marker": "right",
+    "court": [
+      -1.61,
+      -1.18,
+      1.61,
+      1.18,
+      0.04
+    ],
+    "model": "R4/SOT323_2SK3018_C194460_2p20.step",
+    "transform": {
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

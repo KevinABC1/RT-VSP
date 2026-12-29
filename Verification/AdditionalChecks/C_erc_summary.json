@@ -1,0 +1,18 @@
+{
+  "tag": "E8CK",
+  "side": "C",
+  "category": "erc",
+  "pcb": "e242ad10a80ac2aa4e09a647c724c661801b1654379ee5a2a2c4efd1688b7988",
+  "enabled": [
+    "footprint_filter",
+    "four_way_junction",
+    "simulation_model_issue",
+    "single_global_label"
+  ],
+  "still_ignored": [],
+  "errors": 0,
+  "types": {},
+  "total": 0,
+  "unconnected": 0,
+  "parity": 0
+}

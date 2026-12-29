@@ -1,0 +1,212 @@
+{
+  "sha256": "7da8018c981c0afffa70926a4a669114ba7dea1018eaa0e9befd59e38bf003f2",
+  "holes": {
+    "via_sections": 1854,
+    "drill_positions": 1850,
+    "stacked_positions": 4,
+    "deepest_stack": 2,
+    "shared_interfaces": {
+      "laser+laser": 4
+    },
+    "spans": {
+      "1-6": 1844,
+      "1-2": 6,
+      "2-3": 4
+    },
+    "over_aspect_limit": 0,
+    "laser_close_to_limit": {
+      "2-3": 4
+    },
+    "max_ar_by_type": {
+      "laser": 0.994,
+      "PTH": 5.333333
+    },
+    "ring_low": 0,
+    "laser_size_low_or_high": 0,
+    "via_ring_lt_75um": 1175,
+    "cap_or_fill_absent": 0,
+    "hole_to_outline": 0.574,
+    "pin_slots": 21,
+    "slot_fail": 0,
+    "pin_ring_min": 0.15401,
+    "pin_ring_lt150": 0,
+    "pin_ring_lt200": 101,
+    "pin_ring_lt7mil": 13,
+    "pair_min": {
+      "pin_via": 0.369239,
+      "different_net_via": 0.250703,
+      "same_net_via": 0.251746
+    },
+    "below_edge_limit": {}
+  },
+  "overlap": {
+    "bore_pad_pairs": 10,
+    "unique_bore_hits": 10,
+    "pad_centres_over_via": 10,
+    "by_type": {
+      "laser": 6,
+      "PTH": 4
+    },
+    "by_ref": {
+      "J204": 6,
+      "C83": 1,
+      "C82": 1,
+      "R89": 1,
+      "R91": 1
+    },
+    "other_net": 0,
+    "missing_treatment": 0
+  },
+  "screening": "3/4 mil advisory and project HDI limits",
+  "client_executed_by_script": false,
+  "copper": {
+    "layers": [
+      {
+        "layer": 1,
+        "copper": "F.Cu",
+        "thickness": 0.035,
+        "trace_min_mm": 0.101,
+        "gap_min_mm": 0.100305,
+        "edge_min_mm": 0.519,
+        "edge_net": "TYPEC0_SBU2",
+        "edge_obj": "V1489",
+        "outside": 0,
+        "close_pairs": 3521,
+        "under_3mil": 0,
+        "pad_trace_low": 0,
+        "ties": 0,
+        "minimum_by_type": {
+          "pad_track": 0.10101,
+          "pad_via": 0.100305,
+          "track_via": 0.101,
+          "track_track": 0.10046,
+          "via_via": 0.101847,
+          "via_zone": 0.1395,
+          "track_zone": 0.139499
+        }
+      },
+      {
+        "layer": 2,
+        "copper": "In1.Cu",
+        "thickness": 0.035,
+        "trace_min_mm": null,
+        "gap_min_mm": 0.101847,
+        "edge_min_mm": 0.519,
+        "edge_net": "TYPEC0_SBU2",
+        "edge_obj": "V1489",
+        "outside": 0,
+        "close_pairs": 1474,
+        "under_3mil": 0,
+        "pad_trace_low": 0,
+        "ties": 0,
+        "minimum_by_type": {
+          "via_via": 0.101847,
+          "pad_via": 0.104945,
+          "via_zone": 0.126499,
+          "pad_zone": 0.126499
+        }
+      },
+      {
+        "layer": 3,
+        "copper": "In2.Cu",
+        "thickness": 0.018,
+        "trace_min_mm": 0.108,
+        "gap_min_mm": 0.101847,
+        "edge_min_mm": 0.519,
+        "edge_net": "TYPEC0_SBU2",
+        "edge_obj": "V1489",
+        "outside": 0,
+        "close_pairs": 310,
+        "under_3mil": 0,
+        "pad_trace_low": 0,
+        "ties": 0,
+        "minimum_by_type": {
+          "via_via": 0.101847,
+          "pad_via": 0.104945,
+          "track_via": 0.141,
+          "track_track": 0.15
+        }
+      },
+      {
+        "layer": 4,
+        "copper": "In3.Cu",
+        "thickness": 0.018,
+        "trace_min_mm": 0.1,
+        "gap_min_mm": 0.101847,
+        "edge_min_mm": 0.519,
+        "edge_net": "TYPEC0_SBU2",
+        "edge_obj": "V1489",
+        "outside": 0,
+        "close_pairs": 3445,
+        "under_3mil": 0,
+        "pad_trace_low": 0,
+        "ties": 0,
+        "minimum_by_type": {
+          "track_via": 0.10237,
+          "via_via": 0.101847,
+          "track_track": 0.102475,
+          "pad_track": 0.10314,
+          "pad_via": 0.104945,
+          "track_zone": 0.126497,
+          "via_zone": 0.126499,
+          "pad_zone": 0.126498,
+          "zone_zone": 0.144405
+        }
+      },
+      {
+        "layer": 5,
+        "copper": "In4.Cu",
+        "thickness": 0.035,
+        "trace_min_mm": null,
+        "gap_min_mm": 0.101847,
+        "edge_min_mm": 0.519,
+        "edge_net": "TYPEC0_SBU2",
+        "edge_obj": "V1489",
+        "outside": 0,
+        "close_pairs": 1466,
+        "under_3mil": 0,
+        "pad_trace_low": 0,
+        "ties": 0,
+        "minimum_by_type": {
+          "via_via": 0.101847,
+          "pad_via": 0.104945,
+          "via_zone": 0.126499,
+          "pad_zone": 0.126499
+        }
+      },
+      {
+        "layer": 6,
+        "copper": "B.Cu",
+        "thickness": 0.035,
+        "trace_min_mm": 0.1,
+        "gap_min_mm": 0.100558,
+        "edge_min_mm": 0.519,
+        "edge_net": "TYPEC0_SBU2",
+        "edge_obj": "V1489",
+        "outside": 0,
+        "close_pairs": 3123,
+        "under_3mil": 0,
+        "pad_trace_low": 0,
+        "ties": 0,
+        "minimum_by_type": {
+          "pad_track": 0.101782,
+          "track_track": 0.100703,
+          "track_via": 0.100558,
+          "via_via": 0.101847,
+          "pad_via": 0.102305,
+          "pad_pad": 0.120435,
+          "via_zone": 0.1455,
+          "track_zone": 0.1455,
+          "pad_zone": 0.146499
+        }
+      }
+    ],
+    "lt_3mil": 0,
+    "below_screen": 0,
+    "below_first": {
+      "pad_via": 2
+    },
+    "edge_min_mm": 0.519,
+    "min_gap_mm": 0.100305
+  }
+}

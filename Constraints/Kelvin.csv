@@ -1,0 +1,9 @@
+﻿ref,sense_pin,R,C,net,remote_rail,rule
+NT1,U1.46,R1.1,C9.1,FB_DDR_S0,VDD_DDR_S0,4 mil sense / 6 mil to signals
+NT2,U1.49,R2.1,C10.1,FB_GPU_S0,VDD_GPU_S0,4 mil sense / 6 mil to signals
+NT3,U1.37,R4.1,C26.1,FB_CPU_LIT_S0,VDD_CPU_LIT_S0,4 mil sense / 6 mil to signals
+NT4,U1.56,R8.1,C43.1,FB_LOGIC_S0,VDD_LOGIC_S0,4 mil sense / 6 mil to signals
+NT5,U1.24,R10.1,C55.1,FB_VDENC_S0,VDD_VDENC_S0,4 mil sense / 6 mil to signals
+NT6,U3.A4,R20.1,C71.1,FB_CPU_BIG0_S0,VDD_CPU_BIG0_S0,4 mil sense / 6 mil to signals
+NT7,U5.A4,R24.1,C82.1,FB_CPU_BIG1_S0,VDD_CPU_BIG1_S0,4 mil sense / 6 mil to signals
+NT8,U6.A4,R27.1,C95.1,FB_NPU_S0,VDD_NPU_S0,4 mil sense / 6 mil to signals

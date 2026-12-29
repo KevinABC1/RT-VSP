@@ -1,0 +1,9 @@
+(version 1)
+# 2+2+2 option only. Laser pairs limited to four signals and adjacent ground returns; independently certify all spans at readback.
+(rule "No buried holes" (constraint disallow buried_via))
+(rule "Only selected SS launches and ground" (condition "A.NetName != 'TYPEC0_SSTX2P' && A.NetName != 'TYPEC0_SSTX2N' && A.NetName != 'TYPEC0_SSRX2N' && A.NetName != 'TYPEC0_SSRX2P' && A.NetName != 'GND'") (constraint disallow micro_via))
+(rule "Laser annulus" (condition "A.Type == 'Via' && A.Via_Type == 'Micro'") (constraint annular_width (min 0.075mm)))
+(rule "Dedicated L3" (condition "A.Type == 'Track' && A.Layer == 'In2.Cu'") (constraint track_width (min 0.108mm)))
+(rule "Plated pin ring" (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'") (constraint annular_width (min 0.15mm)))
+(rule "Mechanical bores" (condition "A.Type == 'Pad' && B.Type == 'Pad'") (constraint hole_to_hole (min 0.45mm)))
+(rule "NPTH to copper" (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'") (constraint hole_clearance (min 0.20mm)))

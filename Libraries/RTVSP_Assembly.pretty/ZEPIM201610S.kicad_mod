@@ -1,0 +1,14 @@
+(footprint "ZEPIM201610S"
+	(version 20240108)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "ZE ZEPIM201610S-R22M C48945463; A2.10 B0.50 C1.70; https://pdf.elecfans.com/p/11992619.html")
+	(property "Reference" "REF**" (at 0 -1.5) (layer "F.Fab") (hide yes) (effects (font (size 0.6 0.6) (thickness 0.1))))
+	(property "Value" "ZEPIM201610S" (at 0 1.5) (layer "F.Fab") (hide yes) (effects (font (size 0.6 0.6) (thickness 0.1))))
+	(attr smd)
+	(pad "1" smd rect (at -0.65 0 0) (size 0.8 1.7)  (layers "F.Cu" "F.Mask" "F.Paste"))
+	(pad "2" smd rect (at 0.65 0 0) (size 0.8 1.7)  (layers "F.Cu" "F.Mask" "F.Paste"))
+	(fp_rect (start -1 -0.8) (end 1 0.8) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
+	(fp_rect (start -1.3 -1.1) (end 1.3 1.1) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+
+(model "${KIPRJMOD}/../Models3D/Proxy/ZEPIM201610S.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))

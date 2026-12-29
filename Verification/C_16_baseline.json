@@ -1,0 +1,181 @@
+{
+ "tag": "E8BH",
+ "board": "C",
+ "base": "E8ZY",
+ "sha": "3cb2d3e36e221b8f2d1007a8a5a1b5eefa6a122961fafac6011130e967917a13",
+ "layers": [
+  "F.Cu",
+  "B.Cu",
+  "In1.Cu",
+  "In2.Cu",
+  "In3.Cu",
+  "In4.Cu",
+  "In5.Cu",
+  "In6.Cu"
+ ],
+ "terminals": 3302,
+ "tracks_and_vias": 26572,
+ "drc": {},
+ "drc_errors": [],
+ "parity": 0,
+ "before": 16,
+ "after": 0,
+ "changed": [
+  [
+   "MIPI_DPHY0_RX_CLKN",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_RX_CLKP",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_RX_D0N",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_RX_D0P",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_RX_D1N",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_RX_D1P",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_RX_D2N",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_RX_D2P",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_TX_CLKN",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_TX_CLKP",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_TX_D2N",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_TX_D2P",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_TX_D3N",
+   1,
+   0
+  ],
+  [
+   "MIPI_DPHY0_TX_D3P",
+   1,
+   0
+  ],
+  [
+   "TYPEC1_SSRX2N",
+   1,
+   0
+  ],
+  [
+   "TYPEC1_SSRX2P",
+   1,
+   0
+  ]
+ ],
+ "lost": [],
+ "load": {
+  "VDD_CPU_BIG0_S0": {
+   "connected": 12,
+   "balls": 12,
+   "open": 0,
+   "sense_tie": [
+    "NT6.2"
+   ],
+   "missing": []
+  },
+  "VDD_CPU_BIG1_S0": {
+   "connected": 10,
+   "balls": 10,
+   "open": 0,
+   "sense_tie": [
+    "NT7.2"
+   ],
+   "missing": []
+  },
+  "VDD_CPU_LIT_S0": {
+   "connected": 10,
+   "balls": 10,
+   "open": 0,
+   "sense_tie": [
+    "NT3.2"
+   ],
+   "missing": []
+  },
+  "VDD_DDR_S0": {
+   "connected": 12,
+   "balls": 12,
+   "open": 0,
+   "sense_tie": [
+    "NT1.2"
+   ],
+   "missing": []
+  },
+  "VDD_GPU_S0": {
+   "connected": 14,
+   "balls": 14,
+   "open": 0,
+   "sense_tie": [
+    "NT2.2"
+   ],
+   "missing": []
+  },
+  "VDD_LOGIC_S0": {
+   "connected": 10,
+   "balls": 10,
+   "open": 0,
+   "sense_tie": [
+    "NT4.2"
+   ],
+   "missing": []
+  },
+  "VDD_NPU_S0": {
+   "connected": 9,
+   "balls": 9,
+   "open": 0,
+   "sense_tie": [
+    "NT8.2"
+   ],
+   "missing": []
+  },
+  "VDD_VDENC_S0": {
+   "connected": 8,
+   "balls": 8,
+   "open": 0,
+   "sense_tie": [
+    "NT5.2"
+   ],
+   "missing": []
+  }
+ },
+ "unclaimed": []
+}

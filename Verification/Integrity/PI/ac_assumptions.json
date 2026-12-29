@@ -1,0 +1,55 @@
+{
+  "hypothetical": true,
+  "ESL_nH_ESR_mohm": {
+    "0201": [
+      0.32,
+      16
+    ],
+    "0402": [
+      0.48,
+      10
+    ],
+    "0603": [
+      0.7,
+      7
+    ],
+    "0805": [
+      0.9,
+      5
+    ],
+    "1206": [
+      1.1,
+      5
+    ],
+    "1210": [
+      1.15,
+      4
+    ]
+  },
+  "scenarios_Cfraction_ESR_ESL_multiplier_extra_nH_per_mm": {
+    "optimistic": [
+      0.8,
+      0.7,
+      0.01
+    ],
+    "intermediate": [
+      0.5,
+      1.0,
+      0.05
+    ],
+    "stressed": [
+      0.25,
+      1.6,
+      0.12
+    ]
+  },
+  "mag_range_Hz": [
+    100000.0,
+    100000000.0
+  ],
+  "nearest_load_distance": "projected straight line only",
+  "load_fraction": 0.25,
+  "charge_interval_ns": 100,
+  "includes_VRM_IC_connector": false,
+  "signoff": false
+}

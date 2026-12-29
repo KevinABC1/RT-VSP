@@ -1,0 +1,9 @@
+﻿layer,copper,thickness,trace_min_mm,gap_min_mm,edge_min_mm,edge_net,edge_obj,outside,close_pairs,under_3mil,pad_trace_low,ties,minimum_by_type
+1,F.Cu,0.035,0.09,0.0905,0.508,GND,V654,0,5295,0,0,0,"{'track_via': 0.102052, 'track_track': 0.10096, 'pad_track': 0.091252, 'via_via': 0.1015, 'pad_via': 0.09138, 'via_zone': 0.111499, 'track_zone': 0.111498, 'pad_zone': 0.0905, 'zone_zone': 0.115619}"
+2,In1.Cu,0.018,0.094,0.1015,0.508,GND,V654,0,1238,0,0,0,"{'track_via': 0.102422, 'via_via': 0.1015, 'via_zone': 0.120499, 'track_zone': 0.120498, 'track_track': 0.111093}"
+3,In2.Cu,0.035,0.1016,0.101291,0.521792,TYPEC0_SBU1,V2716,0,1521,0,0,0,"{'track_via': 0.101291, 'via_via': 0.102477, 'track_track': 0.103057, 'track_zone': 0.107499, 'via_zone': 0.1075, 'zone_zone': 0.14}"
+4,In3.Cu,0.035,0.09,0.10161,0.521792,TYPEC0_SBU1,V2716,0,2200,0,0,0,"{'track_via': 0.10161, 'via_via': 0.102854, 'track_track': 0.103475, 'via_zone': 0.1075, 'track_zone': 0.107499, 'zone_zone': 0.110822}"
+5,In4.Cu,0.035,0.1,0.101092,0.521792,TYPEC0_SBU1,V2716,0,3194,0,0,0,"{'track_track': 0.101249, 'track_via': 0.101092, 'via_via': 0.102798, 'via_zone': 0.1075, 'track_zone': 0.1075, 'zone_zone': 0.118185}"
+6,In5.Cu,0.035,0.1016,0.101,0.521792,TYPEC0_SBU1,V2716,0,2160,0,0,0,"{'track_via': 0.101186, 'via_via': 0.102158, 'track_track': 0.101, 'track_zone': 0.112497, 'via_zone': 0.112499, 'zone_zone': 0.14}"
+7,In6.Cu,0.018,0.102,0.102158,0.508,GND,V654,0,1768,0,0,0,"{'track_via': 0.10465, 'via_via': 0.102158, 'track_track': 0.1165, 'via_zone': 0.120499, 'track_zone': 0.120498}"
+8,B.Cu,0.035,0.09,0.100366,0.508,GND,V654,0,3806,0,0,8,"{'pad_track': 0.100366, 'track_track': 0.100456, 'track_via': 0.1014, 'via_via': 0.102158, 'pad_via': 0.105, 'track_zone': 0.1115, 'pad_zone': 0.111499, 'via_zone': 0.1115, 'zone_zone': 0.115826}"

@@ -1,0 +1,25 @@
+﻿board,id,feature,x_mm,y_mm,diameter_mm
+C,H1,mounting,4.0,56.0,2.7
+C,H2,mounting,4.0,4.0,2.7
+C,H3,mounting,56.0,56.0,2.7
+C,H4,mounting,56.0,4.0,2.7
+C,J101-P1,TXGA locator,4.25,21.8,0.6
+C,J101-P2,TXGA locator,4.25,48.2,0.6
+C,J102-P1,TXGA locator,40.2,4.25,0.6
+C,J102-P2,TXGA locator,13.8,4.25,0.6
+C,J103-P1,TXGA locator,8.13,56.13,0.6
+C,J103-P2,TXGA locator,34.53,56.13,0.6
+C,J104-P1,TXGA locator,55.75,42.2,0.6
+C,J104-P2,TXGA locator,55.75,15.8,0.6
+B,H4,mounting,75.0,23.0,2.7
+B,H3,mounting,75.0,75.0,2.7
+B,H2,mounting,23.0,23.0,2.7
+B,H1,mounting,23.0,75.0,2.7
+B,J201-P1,TXGA locator,74.75,57.2,0.6
+B,J201-P2,TXGA locator,74.75,30.8,0.6
+B,J202-P1,TXGA locator,38.8,74.75,0.6
+B,J202-P2,TXGA locator,65.2,74.75,0.6
+B,J203-P1,TXGA locator,70.87,22.87,0.6
+B,J203-P2,TXGA locator,44.47,22.87,0.6
+B,J204-P1,TXGA locator,23.25,36.8,0.6
+B,J204-P2,TXGA locator,23.25,63.2,0.6

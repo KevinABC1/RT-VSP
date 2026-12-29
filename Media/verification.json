@@ -1,0 +1,68 @@
+{
+  "RT-VSP-E8CK.mp4": {
+    "bytes": 42577457,
+    "sha256": "f148f43da92340f9a9eb49661d1d78b0f3af2afac332ba9f4ff5343553c8b434",
+    "fps": 24.0,
+    "frames": 4320,
+    "seconds": 180.0,
+    "canvas": [
+      1920,
+      1080
+    ],
+    "audio": "AAC 48k mono",
+    "video": "H264 4:2:0",
+    "full_decode_exit": 0,
+    "preview_frames": [
+      196,
+      484,
+      772,
+      1020,
+      1348,
+      1596,
+      1924,
+      2212,
+      2460,
+      2748,
+      3036,
+      3324,
+      3652,
+      3940,
+      4228
+    ]
+  },
+  "RT-VSP-E8CK-1080p.mp4": {
+    "bytes": 107754613,
+    "sha256": "1c55d8358f11c1669125d3dadc98f3fb70318475b12718ed91660c0f788a4da0",
+    "fps": 24.0,
+    "frames": 4320,
+    "seconds": 180.0,
+    "canvas": [
+      1920,
+      1080
+    ],
+    "audio": "AAC 48k mono",
+    "video": "H264 4:2:0",
+    "full_decode_exit": 0,
+    "preview_frames": [
+      196,
+      484,
+      772,
+      1020,
+      1348,
+      1596,
+      1924,
+      2212,
+      2460,
+      2748,
+      3036,
+      3324,
+      3652,
+      3940,
+      4228
+    ]
+  },
+  "RT-VSP.zh-CN.srt": {
+    "sha256": "0165f291e3bca7ead2aa3799f615d459807b0afe10a38ca9067e0223254d6b19",
+    "captions": 30
+  }
+}

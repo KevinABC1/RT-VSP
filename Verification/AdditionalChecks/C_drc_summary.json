@@ -1,0 +1,19 @@
+{
+  "tag": "E8CK",
+  "side": "C",
+  "category": "drc",
+  "pcb": "e242ad10a80ac2aa4e09a647c724c661801b1654379ee5a2a2c4efd1688b7988",
+  "enabled": [
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch",
+    "missing_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries"
+  ],
+  "still_ignored": [],
+  "errors": 0,
+  "types": {},
+  "total": 0,
+  "unconnected": 0,
+  "parity": 0
+}
